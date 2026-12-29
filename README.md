@@ -2,7 +2,7 @@
 
 **Six mini games & tools in one place — free, instant, in your browser.**
 
-**Live site:** https://mini-games-arcade.netlify.app/ *(link added after first deploy)*
+**Live site:** https://rahul-mini-games-arcade.netlify.app/
 
 | Game | About | Play | Original repo |
 |---|---|---|---|
