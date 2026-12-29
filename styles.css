@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(1000px 600px at 20% -10%,#3b2d8f 0,transparent 60%),radial-gradient(900px 500px at 90% 0,#0e7490 0,transparent 55%),#0b0b1e;color:#f4f4fb;min-height:100vh}
+header{text-align:center;padding:56px 20px 10px}
+.logo{font-size:56px}
+h1{margin:8px 0;font-size:clamp(32px,6vw,52px);letter-spacing:-.02em}
+header p{color:#c7c7e0;line-height:1.6;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;max-width:1020px;margin:36px auto;padding:0 20px}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:26px;text-decoration:none;color:inherit;transition:transform .15s,background .15s,border-color .15s}
+.card:hover{transform:translateY(-4px);background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)}
+.emoji{font-size:44px}
+.kind{margin-top:14px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8be9fd}
+.card h2{margin:6px 0 8px;font-size:22px}
+.card p{margin:0 0 18px;color:#c7c7e0;line-height:1.55;font-size:15px}
+.play{font-weight:700;color:#ffd166}
+footer{text-align:center;padding:10px 20px 44px;color:#9a9ac0;font-size:14px}
+footer a{color:#8be9fd}
